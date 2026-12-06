@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background: #0E2A33; color: #E8F1EE; font-variant-numeric: tabular-nums; }
+input, select { background: transparent; outline: none; }
+input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid #7FD1B9; outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
